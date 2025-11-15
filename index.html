@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lahore Weather Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <article class="weather-card" role="region" aria-label="Current weather for Lahore, Pakistan">
+         <input type="text" name="" id="userInput" placeholder="Enter City Name">
+         <button id="btn">Search</button>
+
+        <div class="meta">
+            <div class="place" aria-hidden="false">
+                <span class="name">Lahore, Punjab</span>
+                <span class="region">Pakistan • Lat 31.55, Lon 74.34</span>
+            </div>
+
+            <div class="localtime" title="Local time">2025-11-14 11:58</div>
+        </div>
+
+        <div class="main">
+            <div class="temp-row">
+                <div>
+                    <div class="temp">22.3<span class="unit">°C</span></div>
+                    <div class="cond">Mist • Visibility: 1.5 km</div>
+                </div>
+            </div>
+
+            <div class="feels">Feels like 22.2°C • Wind NNW 7.2 kph</div>
+            <div style="height:6px"></div>
+        </div>
+
+        <div class="icon-block" aria-hidden="false">
+            <!-- icon URL uses the supplied path; ensure protocol is present -->
+            <img class="weather-icon" src="https://cdn.weatherapi.com/weather/64x64/day/143.png" alt="Mist icon">
+            <div class="aqi-badge" title="Air quality PM2.5">PM2.5: 69.75</div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="label">Humidity</div>
+                <div class="value">46%</div>
+            </div>
+
+            <div class="stat">
+                <div class="label">Pressure</div>
+                <div class="value">1018 mb</div>
+            </div>
+
+            <div class="stat">
+                <div class="label">UV index</div>
+                <div class="value">3.5</div>
+            </div>
+
+            <div class="stat">
+                <div class="label">Gust</div>
+                <div class="value">8.3 kph</div>
+            </div>
+
+            <div class="stat">
+                <div class="label">Precipitation</div>
+                <div class="value">0.0 mm</div>
+            </div>
+
+            <div class="stat">
+                <div class="label">PM10</div>
+                <div class="value">71.85</div>
+            </div>
+        </div>
+
+        <div class="foot">
+            <div>Last updated: 2025-11-14 11:45</div>
+            <div style="text-align:right">Air quality index: US EPA 4 • GB DEFRA 9</div>
+        </div>
+
+    </article>
+
+    <script src="app2.js"></script>
+
+</body>
+
+</html>

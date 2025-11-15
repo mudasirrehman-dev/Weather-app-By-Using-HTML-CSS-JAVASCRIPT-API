@@ -1,0 +1,184 @@
+  :root {
+      --bg: #f3f6ff;
+      --card: #ffffff;
+      --accent: #4b6ef6;
+      --muted: #687089;
+      --green: #2ecc71;
+      --orange: #ff9f43;
+      --red: #ff6b6b;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+
+  body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #eef3ff 0%, #fdfdfd 100%);
+      padding: 24px;
+  }
+
+  .weather-card {
+      width: 360px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), var(--card));
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(35, 50, 80, 0.08);
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 1fr 120px;
+      gap: 12px;
+      align-items: center;
+  }
+
+  /* Header / location + time */
+  .meta {
+      grid-column: 1 / -1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+  }
+
+  .place {
+      display: flex;
+      flex-direction: column;
+  }
+
+  .place .name {
+      font-weight: 700;
+      font-size: 16px;
+      color: #0f1724;
+      letter-spacing: 0.2px;
+  }
+
+  .place .region {
+      font-size: 12px;
+      color: var(--muted);
+  }
+
+  .localtime {
+      font-size: 12px;
+      color: var(--muted);
+      background: #f4f7ff;
+      padding: 6px 10px;
+      border-radius: 999px;
+  }
+
+  /* Main */
+  .main {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-right: 6px;
+  }
+
+  .temp-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+  }
+
+  .temp {
+      font-size: 44px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+  }
+
+  .temp .unit {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-left: 6px;
+  }
+
+  .cond {
+      font-size: 14px;
+      color: var(--muted);
+  }
+
+  .feels {
+      font-size: 13px;
+      color: var(--muted);
+  }
+
+  /* Icon block */
+  .icon-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      justify-self: end;
+  }
+
+  .weather-icon {
+      width: 92px;
+      height: 92px;
+      display: block;
+  }
+
+  .aqi-badge {
+      font-size: 12px;
+      padding: 6px 8px;
+      border-radius: 999px;
+      background: #fff7e6;
+      border: 1px solid rgba(0, 0, 0, 0.03);
+      color: #7a5b00;
+      font-weight: 700;
+  }
+
+  /* grid of small stats */
+  .stats {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 4px;
+  }
+
+  .stat {
+      background: linear-gradient(180deg, #ffffff, #fbfdff);
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(20, 30, 60, 0.03);
+  }
+
+  .stat .label {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 6px;
+  }
+
+  .stat .value {
+      font-weight: 700;
+      font-size: 14px;
+      color: #0f1724;
+  }
+
+  /* small footnote row */
+  .foot {
+      grid-column: 1 / -1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+  }
+
+  /* responsive */
+  @media (max-width:420px) {
+      .weather-card {
+          width: 100%;
+          grid-template-columns: 1fr;
+      }
+
+      .icon-block {
+          justify-self: start;
+          flex-direction: row;
+          gap: 12px;
+      }
+  }
